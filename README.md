@@ -1,6 +1,6 @@
 # 🎓 SQL Server University Database
 
-تمرین جامع SQL Server برای طراحی، پیاده‌سازی و مدیریت یک پایگاه داده دانشگاهی. این پروژه تمامی مباحث اصلی SQL Server از طراحی دیتابیس تا مباحث پیشرفته مانند **Stored Procedure، Function، Trigger، CTE، Transaction و Index** را پوشش می‌دهد.
+تمرین جامع SQL Server برای طراحی، پیاده‌سازی و مدیریت یک پایگاه داده دانشگاهی. این پروژه تمامی مباحث اصلی SQL Server از طراحی دیتابیس تا مباحث پیشرفته مانند **Stored Procedure، Function، Trigger، CTE، Transaction و Index** را پوشش می‌دهد(مباحث پایه و ابتدایی گفته نشده).
 
 ---
 
